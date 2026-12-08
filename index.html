@@ -30,10 +30,10 @@
     </div>
 
     <!--Logo + Navigation Bar, for desktop & mobile-->
-    <nav class="navbar md:navbar-expand">
+    <nav class="navbar md:navbar-expand" aria-label="Primary Navigation">
         <div class="container justify-content-start gap-3">
             <!--Inserts logo png-->
-            <img src="img/logo-pink.png" alt="Malaya" height="100px">
+            <img src="img/logo-pink.png" alt="Malaya" height="100">
 
             <!--Inserts the navigation bar in a row for desktop sizes but appears as a hamburger icon toggle for mobile-->
             <button class="btn-icon navbar-toggler" type="button"
@@ -48,7 +48,7 @@
                 </div>
 
                 <div class="drawer-body">
-                    <ul class="nav navbar-nav align-items-md-center md:ms-4">
+                    <ul class="nav navbar-nav md:align-items-center md:ms-4">
                         <li class="nav-item"><a class="nav-link" href="#" aria-label="Home Page">HOME</a></li>
                         <li class="nav-item"><a class="nav-link" href="#shop" aria-label="Shop Page">SHOP</a></li>
                         <li class="nav-item"><a class="nav-link" href="#about" aria-label="About Page">ABOUT</a></li>
@@ -61,6 +61,7 @@
 
     <!--Hero Section-->
     <header id="heroCarousel" class="carousel carousel-overlay slide">
+        <h1 class="visually-hidden">Featured Banners</h1>
 
         <!--Slides Container-->
         <div class="carousel-inner">
@@ -89,18 +90,6 @@
             </div>
         </div>
 
-        <!--Overlay Tagline Text (stays still while slides move)-->
-        <div class="position-absolute top-50 start-50 translate-middle text-start w-75 z-2" style="pointer-events: none;">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-7">
-                        <h1 class="display-4 fw-extrabold mb-3">Sa isip, puso<br>
-                            at gawa.</h1>
-                    </div>
-                </div>
-            </div>
-        </div>
-
         <!--Overlay Carousel Indicators-->
         <div class="carousel-overlay-controls justify-content-center">
             <div class="carousel-indicators">
@@ -116,9 +105,10 @@
         <div class="container-fluid px-0">
             <div class="p-4 p-md-5 custom-banner-bg">
                 <div class="container">
-                    <div class="d-flex align-items-baseline gap-3">
+                    <div class="d-flex align-items-center gap-7">
                         <h2 class="mb-0">SHOP NOW</h2>
-                        <a href="#shop" class="h4 mb-0 text-decoration-none text-nowrap">
+                        <div class="vr bg-white"></div>
+                        <a href="#shop" class="h3 mb-0 text-decoration-none text-nowrap">
                             view more &rarr;
                         </a>
                     </div>
@@ -147,15 +137,16 @@
                     <!--Product Details-->
                     <div class="card-body px-0 pb-0 pt-2">
                         <p class="card-sizing fw-light">Unisex, XS - 3XL</p>
-                        <a id="card-title" href="product1.html" class="text-decoration-none">
-                            <h4>Don't Be Late Tee</h4>
+                        <a class="card-title text-decoration-none" href="product1.html" class="text-decoration-none">
+                            <h3 class="h4">Don't Be Late Tee</h3>
                         </a>
-                        <h4 class="card-price fw-bold">₱ 499.00</h4>
+                        <p class="card-price h4 fw-bold">₱ 499.00</h4>
                             <div class="d-flex justify-content-between align-items-center mb-0 small">
-                                <span class="card-rating fs-5 fw-light">
-                                    <span class="star-rating">★</span> 4.8 (155)</span>
+                                <span class="card-rating fs-md fw-light">
+                                    <span class="star-rating" aria-hidden="true">★</span>
+                                    <span class="visually-hidden">Rating:</span> 4.8 (155)
                                 </span>
-                                <span class="card-stock fs-5 fw-light">In-stock</span>
+                                <span class="card-stock fs-md fw-medium">In-stock</span>
                             </div>
                     </div>
                 </div>
@@ -176,15 +167,16 @@
                     <!--Product Details-->
                     <div class="card-body px-0 pb-0 pt-2">
                         <p class="card-sizing fw-light">Unisex, XS - 3XL</p>
-                        <a id="card-title" href="product2.html" class="text-decoration-none">
-                            <h4>Everyday Comfort Tee</h4>
+                        <a class="card-title text-decoration-none" href="product2.html" class="text-decoration-none">
+                            <h3 class="h4">Everyday Comfort Tee</h3>
                         </a>
-                        <h4 class="card-price fw-bold">₱ 499.00</h4>
+                        <p class="card-price h4 fw-bold">₱ 499.00</h4>
                             <div class="d-flex justify-content-between align-items-center mb-0 small">
-                                <span class="card-rating fs-5 fw-light">
-                                    <span class="star-rating">★</span> 5.0 (206)</span>
+                                <span class="card-rating fs-md fw-light">
+                                    <span class="star-rating" aria-hidden="true">★</span>
+                                    <span class="visually-hidden">Rating:</span> 5.0 (206)
                                 </span>
-                                <span class="card-stock fs-5 fw-light">In-stock</span>
+                                <span class="card-stock fs-md fw-medium">In-stock</span>
                             </div>
                     </div>
                 </div>
@@ -205,15 +197,16 @@
                     <!--Product Details-->
                     <div class="card-body px-0 pb-0 pt-2">
                         <p class="card-sizing fw-light">Unisex, XS - 3XL</p>
-                        <a id="card-title" href="product3.html" class="text-decoration-none">
-                            <h4>Do Good Work Tee</h4>
+                        <a class="card-title text-decoration-none" href="product3.html" class="text-decoration-none">
+                            <h3 class="h4">Do Good Work Tee</h3>
                         </a>
-                        <h4 class="card-price fw-bold">₱ 499.00</h4>
+                        <p class="card-price h4 fw-bold">₱ 499.00</h4>
                             <div class="d-flex justify-content-between align-items-center mb-0 small">
-                                <span class="card-rating fs-5 fw-light">
-                                    <span class="star-rating">★</span> 4.9 (182)</span>
+                                <span class="card-rating fs-md fw-light">
+                                    <span class="star-rating" aria-hidden="true">★</span>
+                                    <span class="visually-hidden">Rating:</span> 4.9 (182)
                                 </span>
-                                <span class="card-stock fs-5 fw-light">In-stock</span>
+                                <span class="card-stock fs-md fw-medium">In-stock</span>
                             </div>
                         
                     </div>
@@ -275,6 +268,7 @@
                     <!--2nd Column: Email Address Text Field + SUBSCRIBE Button + Hint-->
                     <div class="md:col-6 d-flex flex-column align-items-center">
                         <div class="w-100 text-center md:text-start">
+                            <label for="newsEmail" class="visually-hidden">Email Address</label>
                             <div class="d-flex gap-2">
                                 <input type="email" class="form-control" id="newsEmail" placeholder="Email Address" aria-label="Enter your email address" aria-describedby="newsHelp" required>
                                 <button class="btn btn-primary text-nowrap" type="submit">SUBSCRIBE</button>
@@ -297,24 +291,26 @@
                 <!--Column 1: Social Media + Copyright-->
                 <div class="md:col-4 d-flex flex-column align-items-center">
                     <div class="text-center md:text-start d-flex flex-column h-100">
-                        <h4 class="fw-medium mb-2">FOLLOW US ON</h4>
-                        <div class="d-flex gap-3 justify-content-center md:justify-content-start">
-                            <a href="https://facebook.com" class="fg-2 text-decoration-none fs-5" aria-label="Facebook" target="_blank" rel="noopener">
-                                <svg xmlns="http://w3.org" width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+                        <h4 class="fw-medium mb-2" id="social-heading">FOLLOW US ON</h4>
+
+                        <div class="d-flex gap-2 justify-content-center md:justify-content-start" role="group" aria-labelledby="social-heading">
+                            <a href="https://facebook.com" class="fg-2 text-decoration-none fs-md d-inline-flex p-2" aria-label="Follow Malaya on Facebook (opens in a new tab)" target="_blank" rel="noopener noreferrer">
+                                <svg xmlns="http://w3.org" width="28" height="28" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
                                     <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
                                 </svg>
                             </a>
-                            <a href="https://instagram.com" class="fg-2 text-decoration-none fs-5" aria-label="Instagram" target="_blank" rel="noopener">
-                                <svg xmlns="http://w3.org" width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+                            <a href="https://instagram.com" class="fg-2 text-decoration-none fs-md d-inline-flex p-2" aria-label="Follow Malaya on Instagram (opens in a new tab)" target="_blank" rel="noopener noreferrer">
+                                <svg xmlns="http://w3.org" width="28" height="28" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
                                     <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
                                 </svg>
                             </a>
-                            <a href="https://youtube.com" class="fg-2 text-decoration-none fs-5" aria-label="YouTube" target="_blank" rel="noopener">
-                                <svg xmlns="http://w3.org" width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+                            <a href="https://youtube.com" class="fg-2 text-decoration-none fs-md d-inline-flex p-2" aria-label="Follow Malaya on YouTube (opens in a new tab)" target="_blank" rel="noopener noreferrer">
+                                <svg xmlns="http://w3.org" width="28" height="28" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
                                     <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
                                 </svg>
                             </a>
                         </div>
+
                         <span class="fg-2 small mt-auto">&copy; 2026 Malaya by the Byte of 87.</span>
                     </div>
                 </div>
