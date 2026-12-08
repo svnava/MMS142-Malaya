@@ -105,7 +105,7 @@ textarea:focus-visible {
     outline-offset: 2px;
 }
 
-.site-header a:focus-visible {
+.navbar a:focus-visible {
     outline-color: var(--white);
 }
 
@@ -208,7 +208,9 @@ main {
     text-decoration: underline;
 }
 
-.contact-introduction h2 {
+.contact-introduction h1 {
+    font-size: 3rem;
+    font-weight: 700;
     color: var(--primary-dark)
 }
 
@@ -246,7 +248,7 @@ main {
     box-shadow: 0 0 0 2px var(--secondary);
 }
 
-#card-title {
+.card-title {
     font-weight: 500;
     color: var(--secondary);
 }
@@ -443,6 +445,7 @@ main {
 
 #newsletter .btn:hover {
     background-color: var(--secondary-dark);
+    color: var(--white);
 }
 
 /* =================================
